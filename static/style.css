@@ -125,3 +125,44 @@ button {
 .message.bot.fade-in {
     animation: fade-in 300ms ease-out;
 }
+
+@media (max-width: 768px) {
+    .chatbot {
+        width: 100%;
+        margin: 0;
+    }
+
+    form {
+        width: calc(100% - 40px);
+    }
+    .chatbot.empty form {
+        top: 91%;
+        bottom: auto;
+        transform: translate(-50%, -50%);
+    }
+    #greeting {
+        font-size: 25px;
+        top: calc(55% - 60px);
+        width: 100%;
+        text-align: center;
+    }
+    .chatbot.empty h1 {
+        font-size: 50px;
+        font-weight: 600;
+        position: fixed;
+        top: calc(53% - 110px);
+        left: 48%;
+        transform: translateX(-50%);
+        margin: 0;
+    }
+    h1 {
+        font-size: 30px;
+        display: flex;
+        align-items: center;
+        gap: 12px;
+    }
+    .chatbot:not(.empty) {
+        padding: 0 16px;
+        box-sizing: border-box;
+    }
+}
