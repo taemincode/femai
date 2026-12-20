@@ -1,0 +1,8 @@
+.venv/
+__pychache__/
+
+credentials.json
+.env
+
+.DS_Storetoken.json
+credentials.json

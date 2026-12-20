@@ -1,0 +1,127 @@
+:root {
+    --primary-color: #c4dcff;
+    --border-color: #e6efff;
+}
+
+body {
+    background-color: #fefcfc;
+    font-family: "Montserrat", sans-serif;
+    padding-bottom: 120px;
+}
+
+.chatbot {
+    width: 724px;
+    margin: 50px auto;
+}
+
+.chatbot.empty form {
+    top: 47%;
+    bottom: auto;
+    transform: translate(-50%, -50%);
+}
+
+.chatbot.empty h1 {
+    font-size: 60px;
+    font-weight: 600;
+    position: fixed;
+    top: calc(43% - 110px);
+    left: 50%;
+    transform: translateX(-50%);
+    margin: 0;
+}
+
+#greeting {
+    font-size: 27px;
+    font-weight: 400;
+    position: fixed;
+    top: calc(46% - 60px);
+    left: 50%;
+    transform: translateX(-50%);
+    margin: 0;
+}
+
+#chat-box {
+    min-height: 70vh;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+    box-sizing: border-box;
+    overflow-anchor: none;
+}
+
+#chat-box::-webkit-scrollbar {
+    display: none;
+}
+
+.message {
+    padding: 10px;
+    margin-bottom: 30px;
+    border-radius: 20px;
+    font-size: 17px;
+    line-height: 2;
+}
+
+.user {
+    width: fit-content;
+    max-width: 70%;
+    padding: 10px 20px;
+    margin-left: auto;
+    background-color: var(--primary-color);
+    display: block;
+}
+
+.bot {
+    background-color: transparent;
+}
+
+h1 {
+    font-size: 50px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+h1 img {
+    width: 1em;
+    height: 1em;
+}
+
+form {
+    position: fixed;
+    bottom: 40px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 724px;
+    display: flex;
+    align-items: center;
+    margin-top: 12px;
+    background-color: white;
+    border: 1px solid var(--border-color);
+    border-radius: 999px;
+    padding: 6px;
+    box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+input {
+    flex: 1;
+    border: none;
+    outline: none;
+    background-color: transparent;
+    font-size: 17px;
+    padding: 10px 20px;
+    font-family: "Montserrat", sans-serif;
+}
+
+button {
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    border: none;
+    background-color: var(--primary-color);
+    cursor: pointer;
+    font-size: 20px;
+    font-family: "Material Symbols Rounded";
+}
+
+.message.bot.fade-in {
+    animation: fade-in 300ms ease-out;
+}

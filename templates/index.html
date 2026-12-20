@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="icon" type="image/svg+xml" href="/static/logo.svg">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Femai</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div class="chatbot empty" id="chatbot">
+
+        <div id="chat-box">
+            <h1>
+                <img src="/static/logo.svg" alt="Femai Logo">
+                Femai
+            </h1>
+            <h2 id="greeting"></h2>
+        </div>
+
+        <form id="chat-form">
+            <input autocomplete="off" autofocus id="user-input" placeholder="Ask Femai" type="text">
+            <button type="submit" class="material-symbols-rounded">arrow_upward</button>
+        </form>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+    <script src="/static/script.js"></script>
+
+</body>
+</html>
